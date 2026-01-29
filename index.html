@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>3A TRANS | Logistics & Transport</title>
+
+<meta name="description" content="3A TRANS شركة نقل بضائع وحاويات داخل مصر. شحن بري، حاويات 20 و40 قدم">
+<meta name="keywords" content="نقل بضائع, نقل حاويات, شركة نقل مصر, 3A TRANS">
+
+<style>
+:root{
+--gold:#cfa84a;
+}
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Segoe UI',Tahoma,sans-serif;
+}
+
+html{scroll-behavior:smooth}
+
+body{
+background:
+linear-gradient(rgba(0,0,0,.6),rgba(0,0,0,.6)),
+url("image/bg2.jpg") center/cover fixed;
+color:#eee;
+}
+
+/* RTL / LTR */
+body.rtl{direction:rtl;text-align:right}
+body.ltr{direction:ltr;text-align:left}
+
+/* HEADER */
+header{
+position:fixed;
+top:0;
+width:100%;
+z-index:1000;
+padding:15px 20px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+background:rgba(0,0,0,.85);
+border-bottom:2px solid var(--gold);
+}
+
+body.rtl header{flex-direction:row-reverse}
+
+.logo{
+display:flex;
+align-items:center;
+gap:10px;
+}
+
+.logo span{
+width:45px;
+height:45px;
+border:2px solid var(--gold);
+border-radius:50%;
+display:flex;
+align-items:center;
+justify-content:center;
+font-weight:bold;
+}
+
+nav a{
+color:#eee;
+text-decoration:none;
+margin:0 12px;
+transition:.3s;
+}
+
+nav a:hover{color:var(--gold)}
+
+.menu{
+display:none;
+font-size:26px;
+cursor:pointer;
+}
+
+/* MOBILE NAV */
+.mobile-nav{
+display:none;
+flex-direction:column;
+background:#000;
+position:absolute;
+top:70px;
+width:100%;
+text-align:center;
+}
+
+.mobile-nav a{
+padding:15px;
+border-bottom:1px solid #333;
+color:#eee;
+text-decoration:none;
+}
+
+/* HERO */
+.hero{
+min-height:100vh;
+padding:120px 20px;
+display:flex;
+flex-direction:column;
+justify-content:center;
+animation:fade 1.2s ease;
+}
+
+.hero h1{
+font-size:40px;
+color:var(--gold);
+}
+
+.hero p{
+max-width:520px;
+margin:15px 0;
+line-height:1.7;
+}
+
+/* BUTTON */
+.btn{
+padding:14px 32px;
+background:var(--gold);
+border:none;
+border-radius:30px;
+font-weight:bold;
+cursor:pointer;
+transition:.3s;
+}
+
+.btn:hover{
+background:#e0bb60;
+transform:translateY(-4px);
+}
+
+/* SECTIONS */
+section{padding:80px 20px}
+
+.title{
+text-align:center;
+font-size:32px;
+color:var(--gold);
+margin-bottom:40px;
+}
+
+/* GRID */
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:25px;
+}
+
+.card{
+background:rgba(255,255,255,.08);
+padding:30px;
+border-radius:16px;
+text-align:center;
+border:1px solid rgba(255,255,255,.12);
+transition:.3s;
+}
+
+.card:hover{
+transform:translateY(-8px);
+border-color:var(--gold);
+}
+
+/* FLEET */
+.gallery{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+gap:20px;
+direction:ltr; /* الصور ثابتة */
+}
+
+.gallery img{
+width:100%;
+height:180px;
+object-fit:cover;
+border-radius:14px;
+border:2px solid var(--gold);
+cursor:pointer;
+transition:.3s;
+}
+
+.gallery img:hover{transform:scale(1.05)}
+
+/* FORM */
+form{max-width:600px;margin:auto}
+
+input,select{
+width:100%;
+padding:14px;
+margin-bottom:14px;
+border-radius:12px;
+border:none;
+font-size:16px;
+}
+
+/* MAP */
+.map iframe{
+width:100%;
+height:300px;
+border-radius:16px;
+border:2px solid var(--gold);
+}
+
+/* FOOTER */
+footer{
+background:#000;
+text-align:center;
+padding:20px;
+border-top:2px solid var(--gold);
+}
+
+/* WHATSAPP */
+.whatsapp{
+position:fixed;
+bottom:20px;
+width:60px;
+height:60px;
+border-radius:50%;
+background:#25D366;
+color:#fff;
+display:flex;
+align-items:center;
+justify-content:center;
+font-size:28px;
+cursor:pointer;
+}
+
+body.rtl .whatsapp{left:20px}
+body.ltr .whatsapp{right:20px}
+
+/* MODAL */
+.modal{
+display:none;
+position:fixed;
+top:0;left:0;
+width:100%;height:100%;
+background:rgba(0,0,0,.9);
+justify-content:center;
+align-items:center;
+z-index:2000;
+}
+
+.modal img{
+max-width:90%;
+max-height:90%;
+border-radius:15px;
+border:3px solid var(--gold);
+}
+
+/* ANIMATION */
+@keyframes fade{
+from{opacity:0;transform:translateY(30px)}
+to{opacity:1;transform:translateY(0)}
+}
+
+/* MOBILE */
+@media(max-width:768px){
+nav{display:none}
+.menu{display:block}
+.hero h1{font-size:32px}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="logo">
+<span>3A</span>
+<h3>3A TRANS</h3>
+</div>
+
+<nav>
+<a href="#home">الرئيسية</a>
+<a href="#services">الخدمات</a>
+<a href="#fleet">الأسطول</a>
+<a href="#order">طلب نقل</a>
+<a href="#contact">تواصل</a>
+</nav>
+
+<div class="menu" onclick="toggleMenu()">☰</div>
+</header>
+
+<div class="mobile-nav" id="mobileNav">
+<a href="#home" onclick="toggleMenu()">الرئيسية</a>
+<a href="#services" onclick="toggleMenu()">الخدمات</a>
+<a href="#fleet" onclick="toggleMenu()">الأسطول</a>
+<a href="#order" onclick="toggleMenu()">طلب نقل</a>
+<a href="#contact" onclick="toggleMenu()">تواصل</a>
+</div>
+
+<div id="home" class="hero">
+<h1>3A TRANS للنقل</h1>
+<p>شركة متخصصة في نقل البضائع والحاويات داخل جميع محافظات مصر بأعلى معايير الأمان.</p>
+<a href="#order"><button class="btn">اطلب نقل الآن</button></a>
+</div>
+
+<section id="services">
+<h2 class="title">خدماتنا</h2>
+<div class="grid">
+<div class="card">🚛 نقل بري داخلي</div>
+<div class="card">📦 بضائع ثقيلة</div>
+<div class="card">🚢 حاويات 20 / 40 قدم</div>
+</div>
+</section>
+
+<section id="fleet">
+<h2 class="title">أسطولنا</h2>
+<div class="gallery">
+<img src="image/BG1.jpg" onclick="openImg(this.src)">
+<img src="image/truck2.jpg" onclick="openImg(this.src)">
+<img src="image/truck3.jpg" onclick="openImg(this.src)">
+<img src="image/truck4.jpg" onclick="openImg(this.src)">
+</div>
+</section>
+
+<section id="order">
+<h2 class="title">طلب نقل</h2>
+<form onsubmit="sendOrder();return false;">
+<input id="name" placeholder="الاسم" required>
+<input id="phone" placeholder="رقم الهاتف" required>
+<select id="cargo">
+<option>بضائع</option>
+<option>حاويات 20 قدم</option>
+<option>حاويات 40 قدم</option>
+</select>
+<input id="from" placeholder="مكان التحميل">
+<input id="to" placeholder="مكان التسليم">
+<button class="btn">إرسال عبر واتساب</button>
+</form>
+</section>
+
+<section class="map">
+<h2 class="title">موقعنا</h2>
+<iframe src="https://maps.google.com/maps?q=Cairo&t=&z=13&output=embed"></iframe>
+</section>
+
+<section id="contact">
+<h2 class="title">تواصل معنا</h2>
+<p style="text-align:center">📞 01004416868</p>
+<p style="text-align:center">📞 01033316984</p>
+<p style="text-align:center">📞 01013977616</p>
+</section>
+
+<footer>© 2026 | 3A TRANS</footer>
+
+<div class="whatsapp" onclick="openWA()">💬</div>
+
+<div class="modal" id="modal" onclick="closeImg()">
+<img id="modalImg">
+</div>
+
+<script>
+/* AUTO RTL / LTR */
+(function(){
+const lang=navigator.language||navigator.userLanguage;
+if(lang.startsWith("ar")){
+document.documentElement.lang="ar";
+document.documentElement.dir="rtl";
+document.body.classList.add("rtl");
+}else{
+document.documentElement.lang="en";
+document.documentElement.dir="ltr";
+document.body.classList.add("ltr");
+}
+})();
+
+/* MENU */
+function toggleMenu(){
+const m=document.getElementById("mobileNav");
+m.style.display=m.style.display==="flex"?"none":"flex";
+}
+
+/* WHATSAPP ORDER */
+function sendOrder(){
+let msg=`🚛 طلب نقل
+الاسم: ${name.value}
+الهاتف: ${phone.value}
+الشحنة: ${cargo.value}
+من: ${from.value}
+إلى: ${to.value}`;
+window.open("https://wa.me/20104416868?text="+encodeURIComponent(msg));
+}
+
+function openWA(){
+window.open("https://wa.me/20104416868");
+}
+
+/* IMAGES */
+function openImg(src){
+modal.style.display="flex";
+modalImg.src=src;
+}
+
+function closeImg(){
+modal.style.display="none";
+}
+</script>
+
+</body>
+</html>
